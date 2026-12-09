@@ -1,0 +1,125 @@
+{
+  "source": "Daily Line Diary bundled Markdown documents",
+  "documents": {
+    "PRIVACY_POLICY.md": {
+      "locale": "ko",
+      "page": "privacy",
+      "sha256": "24cb08be9b54a0788c5f1e667def1e18f8e911c290be92a240fe1ba26230595c"
+    },
+    "PRIVACY_POLICY_en.md": {
+      "locale": "en",
+      "page": "privacy",
+      "sha256": "6bce9c341c14bd7c981034c45f816acce74805122c3d1d9a942ee561a9a50276"
+    },
+    "PRIVACY_POLICY_fr.md": {
+      "locale": "fr",
+      "page": "privacy",
+      "sha256": "098247b505bddc02cb42c8cd98840993df4887de96355cd917f7cbe2c60ed3d2"
+    },
+    "PRIVACY_POLICY_de.md": {
+      "locale": "de",
+      "page": "privacy",
+      "sha256": "8037fbd8167b8d27c5fb4d7e0be7ed9f8a83511042b1c2640acf5f3370388d56"
+    },
+    "PRIVACY_POLICY_es.md": {
+      "locale": "es",
+      "page": "privacy",
+      "sha256": "b5f8c7fa74bf290bafbff230a85cdac720d9e11578f8d78f027ec1f0ff1212d5"
+    },
+    "PRIVACY_POLICY_it.md": {
+      "locale": "it",
+      "page": "privacy",
+      "sha256": "8054c5eae9d17f115961ad2ac7d76536578d90ebbf6249976271515c1307659a"
+    },
+    "PRIVACY_POLICY_ja.md": {
+      "locale": "ja",
+      "page": "privacy",
+      "sha256": "8d6b9c5e8200fde62558f1bc3f27ccc3c605fcca0a1a4b7805085c3cc062330c"
+    },
+    "PRIVACY_POLICY_pt.md": {
+      "locale": "pt",
+      "page": "privacy",
+      "sha256": "eb721bc6825190eb2928e998044d41cdb4fbdf42322fa827899209e81c04d22a"
+    },
+    "PRIVACY_POLICY_pt_BR.md": {
+      "locale": "pt-BR",
+      "page": "privacy",
+      "sha256": "3fc8905f79c29538a830d19500e577d9071b9179784f506a5b493fb543175270"
+    },
+    "PRIVACY_POLICY_vi.md": {
+      "locale": "vi",
+      "page": "privacy",
+      "sha256": "8d837119265539d3e66ab327c4c39a3834b62df5ef8cd15472b05ce968af3ee2"
+    },
+    "PRIVACY_POLICY_zh_Hans.md": {
+      "locale": "zh-Hans",
+      "page": "privacy",
+      "sha256": "5a42e881a8281022f3235515960047cb5641e123b7ba41cb8b81916a491d9f43"
+    },
+    "PRIVACY_POLICY_zh_Hant.md": {
+      "locale": "zh-Hant",
+      "page": "privacy",
+      "sha256": "8ede9d89f95263a7506507a171eaffe4367f06888fba740133eedc2424f862b4"
+    },
+    "TERMS_OF_USE.md": {
+      "locale": "ko",
+      "page": "terms",
+      "sha256": "e963a7952b76dc43cb4aa85d67960ea090125caad61c62b1deec1b628a89dd29"
+    },
+    "TERMS_OF_USE_en.md": {
+      "locale": "en",
+      "page": "terms",
+      "sha256": "fd67799edc9ecaf0fdbeeb1a590d8995b41c209e311844e19ae373a059e76ceb"
+    },
+    "TERMS_OF_USE_fr.md": {
+      "locale": "fr",
+      "page": "terms",
+      "sha256": "e84c830132f9b38461c8a88c61298b16dac188a2ecfbe4e699ec9025c3c261c6"
+    },
+    "TERMS_OF_USE_de.md": {
+      "locale": "de",
+      "page": "terms",
+      "sha256": "4a225eaf17b78851208d068a884612bc9240d42567c40802f1b257e32ed8531d"
+    },
+    "TERMS_OF_USE_es.md": {
+      "locale": "es",
+      "page": "terms",
+      "sha256": "d5dd878425883b7b51a518f3c9bf91edc6d30944628dfe1132d76792c7f95b1c"
+    },
+    "TERMS_OF_USE_it.md": {
+      "locale": "it",
+      "page": "terms",
+      "sha256": "0fffa7a58bf3329e7cdc10a5547d8038ae300ae61aeeaa5b66ebef5ebe66682e"
+    },
+    "TERMS_OF_USE_ja.md": {
+      "locale": "ja",
+      "page": "terms",
+      "sha256": "dea89ea1ed15566da1568ac06ea760bdcb4e337a197a1f9f41b5835e92851150"
+    },
+    "TERMS_OF_USE_pt.md": {
+      "locale": "pt",
+      "page": "terms",
+      "sha256": "8b60163a89c806a8d6e36e523b8a1b69337217b0203158a92125e065db262d19"
+    },
+    "TERMS_OF_USE_pt_BR.md": {
+      "locale": "pt-BR",
+      "page": "terms",
+      "sha256": "f9ee6ff5b853f4d8d70a8963526b54ca0fe993ecf6af730a3b74aef0ee9532a3"
+    },
+    "TERMS_OF_USE_vi.md": {
+      "locale": "vi",
+      "page": "terms",
+      "sha256": "edc23de0d97a4ba4231e8037d0f86b06af53cbd5028697c537417badc97e9ea0"
+    },
+    "TERMS_OF_USE_zh_Hans.md": {
+      "locale": "zh-Hans",
+      "page": "terms",
+      "sha256": "b3a6b23b5f80ce7461a5f9fe3b08d4b568eead6b0e57092e32360cb26b7ff55f"
+    },
+    "TERMS_OF_USE_zh_Hant.md": {
+      "locale": "zh-Hant",
+      "page": "terms",
+      "sha256": "a43034f6cd20ab22376aa36d590131f458023cf021c1cd3f4d356fbeb688a8d9"
+    }
+  }
+}
